@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Witcher 3: Wild Hunt</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cinzel+Decorative:wght@900&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="snow"></div>
+
+    <header>
+        <a class="logo" href="index.html">🐺 WITCHER</a>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="contracts.html">Contracts</a>
+        </nav>
+        <div class="counter">🐺 <span id="counter">0 / 10</span></div>
+    </header>
+
+    <main>
+        <section class="panel hero">
+            <h1><span>THE</span>Witcher 3<span>WILD HUNT</span></h1>
+            <br>
+            <p class="intro">You follow Ciri's trail through a winter forest. The woods are silent, and torches already
+                burn in the clearing ahead.</p>
+            <p>This site is a small quest. Ten wolves are hidden across its pages. Find them all to claim your reward.
+            </p>
+            <a class="button" href="contracts.html">Accept the contract</a>
+            <span class="wolf" id="wolf1">🐺</span>
+        </section>
+
+        <section class="panel">
+            <h2>Quest rules</h2>
+            <p>1. Ten wolves hide across both pages: five here and five on the Contracts page.</p>
+            <p>2. A wolf is almost invisible. Move the mouse over it and click.</p>
+            <p>3. Found wolves are counted in the header. Progress is saved in your browser.</p>
+            <p>4. Collect all ten and the witcher will be paid.</p>
+            <span class="wolf" id="wolf2">🐺</span>
+        </section>
+
+        <section class="panel">
+            <h2>The world of the Witcher</h2>
+            <div class="columns">
+                <div>
+                    <h3>Geralt of Rivia</h3>
+                    <p>A witcher of the School of the Wolf. A mutant trained to slay monsters for coin. Now he is
+                        searching for his adopted daughter.</p>
+                </div>
+                <div>
+                    <h3>Ciri</h3>
+                    <p>The Child of Destiny, carrying ancient blood. The Wild Hunt chases her across the Continent.</p>
+                </div>
+                <div>
+                    <h3>The Wild Hunt</h3>
+                    <p>Spectral riders from the ship Naglfar. Their arrival means trouble, bitter cold and a dead
+                        silence.</p>
+                </div>
+            </div>
+            <span class="wolf" id="wolf3">🐺</span>
+            <span class="wolf" id="wolf4">🐺</span>
+        </section>
+
+        <section class="panel">
+            <h2>Lands of the hunt</h2>
+            <p>Velen is a marshy land where every road has its gallows and every village its plea for help. Novigrad is
+                a free city of temples, markets and secrets. Skellige is a chain of harsh islands where the winter sea
+                hammers the cliffs.</p>
+            <p>Contracts wait everywhere, and everywhere someone is watching the witcher.</p>
+            <span class="wolf" id="wolf5">🐺</span>
+        </section>
+    </main>
+
+    <footer>
+        <button id="resetButton">Restart the quest</button>
+    </footer>
+
+    <div id="victory">
+        <div class="victory-box">
+            <h2>Contract complete</h2>
+            <p>You found all ten wolves. Yennefer would approve, and Dandelion is already composing a ballad.</p>
+            <div class="reward">Reward: 500 crowns</div>
+            <button class="button" id="closeVictory">Back to the road</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

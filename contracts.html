@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Contracts — The Witcher 3</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cinzel+Decorative:wght@900&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="snow"></div>
+
+    <header>
+        <a class="logo" href="index.html">🐺 WITCHER</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contracts.html" class="active">Contracts</a>
+        </nav>
+        <div class="counter">🐺 <span id="counter">0 / 10</span></div>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Contract board</h2>
+            <p class="intro">Notices pinned to town boards. The rewards are promised, but the monsters will not go
+                quietly.</p>
+            <div class="contract">
+                <div class="name">
+                    <h3>Drowners</h3>
+                </div>
+                <div class="info">Riverbank near an abandoned mill. They attack in packs, rising from the water.</div>
+                <div class="price">120 crowns</div>
+            </div>
+            <div class="contract">
+                <div class="name">
+                    <h3>Leshen</h3>
+                </div>
+                <div class="info">Old forest. Master of the thicket; woodcutters never return.</div>
+                <div class="price">300 crowns</div>
+            </div>
+            <div class="contract">
+                <div class="name">
+                    <h3>Griffin</h3>
+                </div>
+                <div class="info">Cliffs above the trade road. Merchants refuse to travel unguarded.</div>
+                <div class="price">450 crowns</div>
+            </div>
+            <div class="contract">
+                <div class="name">
+                    <h3>Wyvern</h3>
+                </div>
+                <div class="info">Ruins on a hill. Flies low and strikes with a venomous sting.</div>
+                <div class="price">520 crowns</div>
+            </div>
+            <div class="contract">
+                <div class="name">
+                    <h3>Werewolf</h3>
+                </div>
+                <div class="info">Village by the forest. A man by day, a beast by night.</div>
+                <div class="price">380 crowns</div>
+            </div>
+            <span class="wolf" id="wolf6">🐺</span>
+            <span class="wolf" id="wolf7">🐺</span>
+            <span class="wolf" id="wolf8">🐺</span>
+        </section>
+
+        <section class="panel">
+            <h2>A witcher's advice</h2>
+            <div class="columns">
+                <div>
+                    <h3>Preparation</h3>
+                    <p>Drink a potion and coat your blade with the right oil before the fight.</p>
+                </div>
+                <div>
+                    <h3>Signs</h3>
+                    <p>Igni burns, Aard blasts, Quen shields. The right Sign is sometimes worth more than a sword.</p>
+                </div>
+                <div>
+                    <h3>Meditation</h3>
+                    <p>Rest by the fire, restock, and read the notes on every board.</p>
+                </div>
+            </div>
+            <span class="wolf" id="wolf9">🐺</span>
+        </section>
+
+        <section class="panel final">
+            <h2>Turn in the quest</h2>
+            <div class="big-counter" id="bigCounter">0 / 10</div>
+            <p>Find all ten wolves across both pages and claim your reward.</p>
+            <button class="button" id="finishButton" disabled>Claim reward</button>
+            <span class="wolf" id="wolf10">🐺</span>
+        </section>
+    </main>
+
+    <footer>
+        <button id="resetButton">Restart the quest</button>
+    </footer>
+
+    <div id="victory">
+        <div class="victory-box">
+            <h2>Contract complete</h2>
+            <p>You found all ten wolves. Yennefer would approve, and Dandelion is already composing a ballad.</p>
+            <div class="reward">Reward: 500 crowns</div>
+            <button class="button" id="closeVictory">Back to the road</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
